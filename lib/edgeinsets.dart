@@ -9,61 +9,69 @@ class Edgeinsets extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       home: Scaffold(
         appBar: AppBar(
-          title: const Text('ADAYA - EdgeInsets Example'),
+          title: const Text('TASK 2 ADAYA'),
           centerTitle: true,
-          backgroundColor: Colors.teal,
+          backgroundColor: Colors.white,
         ),
-        body: SingleChildScrollView(
+        body: Center(
           child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              // EdgeInsets.all example
+              // EdgeInsets.all
               Container(
-                color: Colors.lightBlue[100],
-                margin: const EdgeInsets.all(10),
-                padding: const EdgeInsets.all(20),
-                child: const Text(
-                  'EdgeInsets.all(20)',
-                  style: TextStyle(fontSize: 18),
+                color: Colors.grey[300],
+                child: Container(
+                  padding: EdgeInsets.all(30),
+                  color: Colors.red,
+                  child: Text('EdgeInsets.all(30)'),
                 ),
               ),
 
-              // EdgeInsets.only example
+              const SizedBox(height: 30),
+
+              // EdgeInsets.symmetric
               Container(
-                color: Colors.green[100],
-                margin: const EdgeInsets.only(left: 30, top: 10),
-                padding: const EdgeInsets.only(right: 20, bottom: 10),
-                child: const Text(
-                  'EdgeInsets.only(right: 20, bottom: 10)',
-                  style: TextStyle(fontSize: 18),
+                width: double.infinity,
+                color: Colors.grey[300],
+                child: Container(
+                  width: double.infinity,
+                  padding: EdgeInsets.symmetric(horizontal: 40, vertical: 10),
+                  color: Colors.yellow,
+                  child: Text(
+                    'EdgeInsets.symmetric(horizontal: 40, vertical: 10)',
+                  ),
                 ),
               ),
 
-              // EdgeInsets.fromLTRB example
+              const SizedBox(height: 30),
+              // EdgeInsets.only
               Container(
-                color: Colors.orange[100],
-                margin: const EdgeInsets.fromLTRB(15, 10, 15, 10),
-                padding: const EdgeInsets.fromLTRB(10, 20, 30, 40),
-                child: const Text(
-                  'EdgeInsets.fromLTRB(10, 20, 30, 40)',
-                  style: TextStyle(fontSize: 18),
+                color: Colors.grey[300],
+                child: Container(
+                  padding: EdgeInsets.only(
+                    left: 30,
+                    top: 10,
+                    right: 5,
+                    bottom: 20,
+                  ),
+                  color: Colors.blue,
+                  child: Text(
+                    'EdgeInsets.only(left: 30, top: 10, right: 5, bottom: 20)',
+                    style: TextStyle(color: Colors.white),
+                  ),
                 ),
               ),
 
-              // EdgeInsets.symmetric example
+              const SizedBox(height: 30),
+              // EdgeInsets.LTRB()
               Container(
-                color: Colors.pink[100],
-                margin: const EdgeInsets.symmetric(
-                  vertical: 15,
-                  horizontal: 25,
-                ),
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 40,
-                  vertical: 20,
-                ),
-                child: const Text(
-                  'EdgeInsets.symmetric(horizontal: 40, vertical: 20)',
-                  style: TextStyle(fontSize: 18),
+                color: Colors.grey[300],
+                child: Container(
+                  padding: EdgeInsets.fromLTRB(10, 20, 30, 40),
+                  color: Colors.green,
+                  child: Text(
+                    'EdgeInsets.fromLTRB(10, 20, 30, 40)',
+                    style: TextStyle(color: Colors.white),
+                  ),
                 ),
               ),
             ],
